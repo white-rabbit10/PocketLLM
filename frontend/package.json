@@ -1,0 +1,27 @@
+{
+  "name": "pocketllm-next",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "next dev -p 3060",
+    "build": "next build",
+    "start": "next start -p 3060"
+  },
+  "dependencies": {
+    "event-source-polyfill": "^1.0.31",
+    "next": "14.2.7",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-markdown": "^10.1.0",
+    "retext-english": "^5.0.0",
+    "retext-sentence-spacing": "^6.0.0",
+    "retext-smartypants": "^6.2.0",
+    "retext-stringify": "^4.0.0",
+    "unified": "^11.0.5"
+  },
+  "devDependencies": {
+    "@types/node": "24.6.2",
+    "@types/react": "19.2.0",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,27 @@
+# ---- Python backend ----
+backend/.venv/
+backend/__pycache__/
+backend/**/*.pyc
+backend/.pytest_cache/
+backend/.env.example
+
+# ---- Node / Next.js frontend ----
+frontend/node_modules/
+frontend/.next/
+frontend/.turbo/
+frontend/npm-debug.log*
+frontend/yarn-error.log*
+frontend/.env.local
+frontend/.env.example
+
+
+.env
+.env.*
+!*.env.example
+frontend/.env.local
+frontend/.env.*
+!frontend/.env.local.example
+
+# Model weights
+backend/models/
+*.gguf
